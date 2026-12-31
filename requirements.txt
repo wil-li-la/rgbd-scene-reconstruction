@@ -1,0 +1,9 @@
+# numpy, scipy, open3d and opencv follow the lock file of the original project
+# (which used opencv-python and Python 3.9; checked here with Python 3.11).
+# Open3D 0.20 gave slightly different ICP results on every run in our check; 0.18 repeats exactly.
+numpy==1.26.4
+scipy==1.13.1
+open3d==0.18.0
+opencv-python-headless==4.8.0.76
+matplotlib
+pytest

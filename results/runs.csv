@@ -1,0 +1,17 @@
+floor,experiment,frames_used,icp,voxel_m,mean_error_m,predicted_m,predicted_before_any_run,seconds
+1,ff_baseline,191,open3d,0.05,1.972799e-01,0.1-0.3,no,268
+1,ff_rawyield_q1,184,open3d,0.05,4.415752e+00,<0.1,yes,333
+1,ff_voxel08,191,open3d,0.08,9.530279e-02,~0.1,no,78
+2,sf_baseline,545,open3d,0.05,1.687271e+00,0.5-2,yes,368
+2,sf_lightfilter,441,open3d,0.05,1.362583e+00,1.0-1.5,yes,236
+2,sf_lightspots,443,open3d,0.05,1.407213e+00,1.1-1.3,yes,235
+2,sf_coloricp,545,coloured,0.05,1.495938e+00,0.6-1.2,yes,425
+2,sf_coloricp,441,coloured,0.05,1.146576e+00,0.4-1.0,yes,273
+2,sf_motioncheck,545,coloured,0.05,1.133184e+00,0.3-0.8,yes,425
+2,sf_motioncheck,441,coloured,0.05,9.52285e-01,0.3-0.8,yes,280
+2,sf_motioncheck2,545,coloured,0.05,4.194599e-01,0.5-0.9,yes,425
+2,sf_motioncheck2,441,coloured,0.05,2.994914e-01,0.4-0.8,yes,273
+2,attempt1_auto,408,open3d,0.05,9.172548e+00,0.2-0.5,yes,
+2,attempt1_route2,356,open3d,0.05,4.548142e+00,0.3-1.0,yes,
+2,attempt1_route2_voxel08,356,open3d,0.08,4.646743e+00,2-4,yes,
+2,attempt1_route2_voxel08,267,open3d,0.08,6.661932e+00,,,
